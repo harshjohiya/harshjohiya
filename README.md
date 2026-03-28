@@ -1,6 +1,6 @@
 <div align="center">
   
-# 👋 Hey there, I'm Harsh Johiya
+# 👋 Hey there, I'm Harsh
 
 </div>
 
