@@ -8,8 +8,11 @@
 
 ## 💡 About Me
 
-I am a second-year Data Science student at IISER Bhopal, passionate about leveraging data and machine learning to solve real-world problems.
-I design intelligent systems, analyze complex datasets, and transform raw data into actionable insights that drive decisions.
+I am a third-year Data Science student at IISER Bhopal, passionate about leveraging data, machine learning, and AI to solve real-world problems.
+
+Currently, I'm working as an intern at a US-based startup, where I'm gaining hands-on experience building practical solutions and applying data science to real-world challenges.
+
+I enjoy designing intelligent systems, analyzing complex datasets, and transforming raw data into actionable insights that drive meaningful decisions.
 
 > *"I believe in learning by doing—if an idea comes to mind, I prototype it, test it, and refine it until it works."*
 
