@@ -8,13 +8,9 @@
 
 ## 💡 About Me
 
-I am a third-year Data Science student at IISER Bhopal, passionate about leveraging data, machine learning, and AI to solve real-world problems.
+I'm a third-year Data Science student at IISER Bhopal. I enjoy building things from scratch, experimenting with ideas, and turning them into working products.
 
-Currently, I'm working as an intern at a US-based startup, where I'm gaining hands-on experience building practical solutions and applying data science to real-world challenges.
-
-I enjoy designing intelligent systems, analyzing complex datasets, and transforming raw data into actionable insights that drive meaningful decisions.
-
-> *"I believe in learning by doing—if an idea comes to mind, I prototype it, test it, and refine it until it works."*
+I'm interested in AI, backend engineering, and building reliable software systems.
 
 ---
 
@@ -51,7 +47,7 @@ I contribute to open-source projects through bug reporting, bug fixes, and regre
 
 <div align="center">
 
-I'm always open to collaborating on interesting data science projects, discussing ML techniques, or exploring new opportunities.
+I'm open to opportunities in AI and software engineering, particularly in backend systems and real-world AI applications.
 
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:johiyaharsh@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/harsh-johiya)
