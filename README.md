@@ -59,7 +59,7 @@ I'm open to opportunities in AI and software engineering, particularly in backen
 
 ---
 
-### 💭 *"Data is not just numbers—it's stories waiting to be told."*
+### 💭 *"Building things that don't exist yet."*
 
 ![Profile Views](https://komarev.com/ghpvc/?username=harshjohiya&color=blueviolet&style=flat-square)
 
