@@ -12,6 +12,8 @@ I'm a third-year Data Science student at IISER Bhopal. I enjoy building things f
 
 I'm interested in AI, backend engineering, and building reliable software systems.
 
+Currently working as a **System Engineer** at a US-based stealth startup and building my own SaaS, **[UserX](https://github.com/harshjohiya/userx)**.
+
 ---
 
 ## 💼 Experience
