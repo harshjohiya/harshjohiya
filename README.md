@@ -20,6 +20,7 @@ I enjoy designing intelligent systems, analyzing complex datasets, and transform
 
 ## 💼 Experience
 
+- **System Engineer** — US-based Stealth Startup
 - **AI Research Intern** — IIT Jodhpur
 - **Research Intern** — IIT Bhubaneswar
 - **AI Intern** — Basera
